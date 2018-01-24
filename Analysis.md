@@ -1,3 +1,7 @@
 # Analysis
 ## Purpose
 Making a program, or writing code serves a purpose. This can be writing for the sake of writing, or writing to solve a problem. As such, I would like to start this analysis with _why_ I'm writing this piece of code.
+
+Firstly, I'm making this bot to solve a problem I've had with my online D&D group. We usually play in Roll20, and chat on IRC. The chatlog of Roll20 is terrible and takes ages to load. As a result, it's pretty hard to see which person has what in regards of magic items. This bot would make that easier. This is how the idea started. From there, I decided that since I already was making a bot, I might as well add some more functionalities. And so, my ideas of what it should do expanded, until it became a bit too much to just keep in my mind. For instance, it started with a simple IRC bot, but then I figured I might as well make it so it can post to Reddit as well. And if I've got that idea, why not make it so I can connect to any arbitrary API, such as Twitter's, 
+
+Secondly, I'd like to hone my programming skills. And in my eyes, this is a good project to do so. It won't involve that many complex algorithms, but it'll be more about connecting to different services (eg: IRC, an API, Discord...), staying connected to them, reading and writing to a database... 
